@@ -114,21 +114,25 @@ function App() {
       {/* Fullscreen Viewer */}
       {isFullscreen && imageUrl && (
         <div
-          className="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4 animate-in fade-in duration-200"
+          className="fixed inset-0 z-50 bg-black/90 backdrop-blur-sm flex items-center justify-center p-4 animate-in fade-in duration-200"
           onClick={() => setIsFullscreen(false)}
         >
+          {/* Close Button - Outside image container for better visibility */}
           <button
             onClick={() => setIsFullscreen(false)}
-            className="absolute top-4 right-4 p-2 bg-white/10 hover:bg-white/20 rounded-full text-white transition-colors"
+            className="absolute top-4 right-4 z-[60] p-3 bg-black/60 hover:bg-black/80 backdrop-blur-md rounded-full text-white transition-all shadow-xl border border-white/20 hover:scale-110"
+            title="Close (Esc)"
           >
             <X className="w-6 h-6" />
           </button>
+
           <div className="relative max-w-full max-h-full overflow-auto bg-white rounded-lg p-2 md:p-8" onClick={(e) => e.stopPropagation()}>
             <img
               src={imageUrl}
               alt="Generated Flow Fullscreen"
               className="max-w-full max-h-[90vh] rounded shadow-2xl"
             />
+            {/* Download Button */}
             <div className="absolute top-4 right-4 flex gap-2">
               <button
                 onClick={handleDownload}
