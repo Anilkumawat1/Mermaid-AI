@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: mermaid
+  ai:
+    google:
+      genai:
+        api-key: YOUR_GOOGLE_GEMINI_API_KEY_HERE
+        chat:
+          options:
+            model: gemini-2.5-flash
+        embedding:
+          options:
+            model: text-embedding-001
+
+server:
+  port: 8081
+
+logging:
+  level:
+    root: INFO
+    org.springframework.ai: DEBUG
+    org.springframework.ai.chat.client: DEBUG
+    org.springframework.ai.chat.client.advisor: DEBUG
