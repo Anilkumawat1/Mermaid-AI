@@ -323,5 +323,9 @@ For issues and questions:
 - Check existing issues for solutions
 
 ---
+## Images
+<img width="1463" height="798" alt="Screenshot 2026-01-18 at 8 32 58 PM" src="https://github.com/user-attachments/assets/8089d6bf-6e50-47f7-a1dd-cf7fd8a338ce" />
+<img width="1467" height="799" alt="Screenshot 2026-01-18 at 8 34 22 PM" src="https://github.com/user-attachments/assets/973a8b4f-a6c2-4985-a575-c867ea1f12ff" />
+<img width="1470" height="874" alt="Screenshot 2026-01-18 at 8 34 44 PM" src="https://github.com/user-attachments/assets/f0b3e871-6167-4de3-81ad-c7ba1ee672f3" />
+<img width="1470" height="877" alt="Screenshot 2026-01-18 at 8 38 06 PM" src="https://github.com/user-attachments/assets/63933a1d-f818-408b-b784-2b2be1d5b791" />
 
-**Made with ❤️ using Spring Boot, React, and Google Gemini AI**
